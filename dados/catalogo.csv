@@ -1,0 +1,4 @@
+tipo;id;titulo;genero;ano;nota;assistido;duracao;temporadas;episodios
+Filme;1;Interestelar;Ficcao;2014;9.5;true;169;0;0
+Filme;2;Cidade de Deus;Drama;2002;9.0;true;130;0;0
+Serie;3;Breaking Bad;Drama;2008;9.8;false;0;5;62

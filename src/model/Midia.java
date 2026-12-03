@@ -27,6 +27,10 @@ public abstract class Midia {
         return id;
     }
 
+    public void setId(int id) {
+        this.id = id;
+    }
+
     public String getTitulo() {
         return titulo;
     }
@@ -69,13 +73,6 @@ public abstract class Midia {
 
     @Override
     public String toString() {
-        String status;
-        if (assistido) {
-            status = "Assistido";
-        } else {
-            status = "Nao assistido";
-        }
-        return "[" + id + "] " + getTipo() + " | " + titulo + " | " + genero + " | " + ano
-                + " | Nota: " + nota + " | " + status + " | " + getDetalhes();
+        return titulo + " (" + getTipo() + ", " + ano + ")";
     }
 }
